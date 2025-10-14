@@ -1,0 +1,4 @@
+user1	pass123	success
+user2	qwerty	failed
+user3	abc@123	success
+user4	123456	failed

@@ -1,0 +1,6 @@
+2025-09-26 11:10:56 [main] INFO  testcases.TC001_PIMtest - logger msg started
+2025-09-26 11:23:06 [main] INFO  testcases.TC001_PIMtest - logger msg started
+2025-09-26 17:32:40 [main] INFO  testcases.TC001_PIMtest - logger msg started
+2025-09-26 17:51:30 [TestNG-tests-2] INFO  testcases.TC001_PIMtest - logger msg started
+2025-09-26 17:51:30 [TestNG-tests-1] INFO  testcases.TC001_PIMtest - logger msg started
+2025-09-26 17:52:26 [TestNG-tests-1] INFO  testcases.TC001_PIMtest - logger msg started
